@@ -1,10 +1,12 @@
-CACHE MANIFEST 
+CACHE MANIFEST
+# v2
 
-CACHE: 
+CACHE:
 GoldHEN.svg
 style.css
 goldhen_2.4b19.3.bin
 index.html
+messi.jpg
 700\alert.js
 700\config.js
 700\lapse.js
@@ -33,5 +35,5 @@ index.html
 700\rop\800.js
 700\rop\850.js
 
-NETWORK: 
-* 
+NETWORK:
+*
